@@ -1,0 +1,72 @@
+{
+  "app": {
+    "title": "Hebrew",
+    "subtitle": "Choose a section"
+  },
+  "menu": {
+    "infinitives": {
+      "title": "Infinitives",
+      "description": "The base form of verbs"
+    },
+    "colors": {
+      "title": "Colors",
+      "description": "Color names and their forms"
+    }
+  },
+  "infinitives": {
+    "title": "Infinitives",
+    "empty": "Exercises are coming soon"
+  },
+  "common": {
+    "back": "Back",
+    "language": "Language"
+  },
+  "colors": {
+    "title": "Colors",
+    "review": {
+      "title": "Review",
+      "description": "Color table with transliteration"
+    },
+    "conjugation": {
+      "title": "Agreement",
+      "description": "Forms by gender and number",
+      "masculine": "masc.",
+      "feminine": "fem.",
+      "singular": "sing.",
+      "plural": "pl.",
+      "invariable": "Does not change for gender or number"
+    },
+    "quiz": {
+      "title": "Self-check",
+      "description": "Guess the color by the word or the word by the color",
+      "mode": {
+        "word": "Word → color",
+        "swatch": "Color → word"
+      },
+      "prompt": {
+        "word": "Choose the color",
+        "swatch": "Choose the word"
+      },
+      "score": "Score",
+      "correct": "Correct!",
+      "wrong": "Wrong",
+      "next": "Next"
+    },
+    "phrases": {
+      "title": "Phrases",
+      "description": "Pick the right color form in a phrase",
+      "prompt": "Choose the correct form",
+      "blank": "blank",
+      "tab": {
+        "exercise": "Exercise",
+        "nouns": "Nouns"
+      },
+      "form": {
+        "ms": "Masculine singular",
+        "fs": "Feminine singular",
+        "mp": "Masculine plural",
+        "fp": "Feminine plural"
+      }
+    }
+  }
+}
